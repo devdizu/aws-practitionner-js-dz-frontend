@@ -6,3 +6,14 @@ node_modules
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+ui-app/node_modules
+ui-app/build
+ui-app/dist
+ui-app/.env
+ui-app/.env.local
+ui-app/.env.development
+ui-app/.env.production
+ui-app/.env.test
+ui-app/.env.*.local
+ui-app/.DS_Store   
