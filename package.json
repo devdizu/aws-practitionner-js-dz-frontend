@@ -5,10 +5,13 @@
     "infra": "bin/infra.js"
   },
   "scripts": {
+    "start": "npm --prefix ui-app start",
+    "build:ui": "npm --prefix ui-app run build",
     "build": "tsc",
     "watch": "tsc -w",
     "test": "jest",
-    "cdk": "cdk"
+    "cdk": "cdk",
+    "build:deploy": "npm run build:ui && npm run build && cdk deploy --all"
   },
   "devDependencies": {
     "@types/jest": "^30",
